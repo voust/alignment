@@ -1,5 +1,7 @@
 # alignment
 
+> This is an early copy that is no longer updated. The current site is [alignment.cx](https://alignment.cx).
+
 **Alignment** (*n.*)
 
 **1.** The extent to which an artificial intelligence system’s objectives, behaviors, and latent reasoning map robustly to human intent and welfare, ensuring the system acts in accordance with the user's desires rather than merely executing the literal command.
